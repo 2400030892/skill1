@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Sample Website</title>
+
+<style>
+body{
+font-family:Arial,sans-serif;
+background:#f5f5f5;
+margin:0;
+text-align:center;
+}
+
+header{
+background:#0078ff;
+color:white;
+padding:20px;
+}
+
+main{
+padding:40px;
+}
+
+button{
+background:#0078ff;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:8px;
+cursor:pointer;
+font-size:16px;
+margin:10px;
+}
+
+button:hover{
+background:#005fcc;
+}
+
+footer{
+margin-top:40px;
+padding:10px;
+background:#333;
+color:white;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Welcome to My Sample Page</h1>
+</header>
+
+<main>
+
+<p>This is a simple website example.</p>
+
+<button onclick="showMessage()">Click Me</button>
+
+<p id="message"></p>
+
+<br><br>
+
+<a href="user.html">
+<button>User Page</button>
+</a>
+
+<a href="admin.html">
+<button>Admin Dashboard</button>
+</a>
+
+</main>
+
+<footer>
+<p>© 2025 My Website</p>
+</footer>
+
+<script>
+function showMessage(){
+document.getElementById("message").textContent="Hello! You clicked the button.";
+}
+</script>
+
+</body>
+</html>
